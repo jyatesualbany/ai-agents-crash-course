@@ -20,3 +20,6 @@ build/
 .cache/
 
 /Dockerfile
+
+# Generated foreclosure CSV exports
+real_estate_agent/output/*.csv
